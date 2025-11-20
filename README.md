@@ -1,21 +1,15 @@
 # Student Directory Portal
 
-Built and organized by Khaleel ibrahim.
+A React app showcasing a student directory with reusable components, nested lists, and conditional rendering, built with Vite.
 
-## Run locally
-1. npm install
-2. npm run dev
+## Components
+- StudentCard: Reusable component displaying student information with nested skill lists and status badges
 
-## File structure
-src/
-  ├─ main.jsx
-  ├─ App.jsx
-  ├─ components/
-      ├─ Header.jsx
-      ├─ StudentCard.jsx
-      ├─ StudentLists.jsx
-      ├─ DirectoryStats.jsx
-      └─ Footer.jsx
-  ├─ index.css
-  ├─ App.css
-  └─ StudentCard.css
+## Links
+- **GitHub Repository:** https://github.com/khaleelibrahims95-cmyk/app.git
+- **Live Website:** https://mellow-sherbet-a6a0bb.netlify.app/
+
+## Run Locally
+1. Clone the repository
+2. Run `npm install`
+3. Run `npm run dev`
